@@ -7,10 +7,10 @@
         "name": "Mohammad Hosein Shahpouri",
         "email": "mh.shahpouri@gmail.com"
     },
-    "homepage": "https://mohammad-hosein-shahpouri.github.io/RequestInfo/",
+    "homepage": "https://mohammad-hosein-shahpouri.github.io/request-info/",
     "repository": {
         "type": "git",
-        "url": "https://github.com/mohammad-hosein-shahpouri/RequestInfo/"
+        "url": "https://github.com/mohammad-hosein-shahpouri/request-info/"
     },
     "dependencies": {
         "class-variance-authority": "^0.7.1",
